@@ -1,0 +1,112 @@
+{
+  "company": {
+    "id": "progumi",
+    "name": "ProGumi Pneuszerviz",
+    "email": "progumi@clawdius.eu",
+    "phone": "+36 30 123 4567",
+    "address": "1107 Budapest, Jászberényi út 47.",
+    "logo_url": "",
+    "brand_color": "#2563eb",
+    "tone": "professional",
+    "opening_hours": {
+      "monday":    {"open": "08:00", "close": "17:00", "break_start": "12:00", "break_end": "13:00"},
+      "tuesday":   {"open": "08:00", "close": "17:00", "break_start": "12:00", "break_end": "13:00"},
+      "wednesday": {"open": "08:00", "close": "17:00", "break_start": "12:00", "break_end": "13:00"},
+      "thursday":  {"open": "08:00", "close": "17:00", "break_start": "12:00", "break_end": "13:00"},
+      "friday":    {"open": "08:00", "close": "16:00", "break_start": "12:00", "break_end": "13:00"},
+      "saturday":  {"open": "09:00", "close": "13:00"},
+      "sunday":    null
+    }
+  },
+  "services": [
+    {
+      "id": "seasonal-tire-change",
+      "name": "Szezonális gumicsere (4 kerék)",
+      "description": "Nyári/téli gumiabroncs csere komplett 4 keréken, kerékanyák utánhúzása 50 km után.",
+      "price": 15000,
+      "duration_minutes": 60,
+      "category": "alap"
+    },
+    {
+      "id": "tire-change-2",
+      "name": "Szezonális gumicsere (2 kerék)",
+      "description": "Nyári/téli gumiabroncs csere 2 keréken (egy tengely).",
+      "price": 9000,
+      "duration_minutes": 30,
+      "category": "alap"
+    },
+    {
+      "id": "tire-purchase-mount",
+      "name": "Gumiabroncs vásárlás + felrakás",
+      "description": "Új gumiabroncs ára + felrakás 4 keréken. Az árat a kiválasztott gumi típusa befolyásolja.",
+      "price": 0,
+      "duration_minutes": 90,
+      "category": "komplex",
+      "note": "Ár egyedi ajánlat alapján"
+    },
+    {
+      "id": "wheel-alignment",
+      "name": "Kerékösszetartás (geometria) beállítás",
+      "description": "Első és hátsó kerékösszetartás beállítás 3D-s géppel.",
+      "price": 12000,
+      "duration_minutes": 60,
+      "category": "alap"
+    },
+    {
+      "id": "puncture-repair",
+      "name": "Defektjavítás",
+      "description": "Gumiabroncs defektjavítás, kerék leszerelésével és visszaszerelésével.",
+      "price": 5000,
+      "duration_minutes": 30,
+      "category": "alap"
+    },
+    {
+      "id": "tire-storage",
+      "name": "Gumi tárolás (1 szezon)",
+      "description": "Éves gumi tárolás hűvös, száraz raktárban. 4 kerékre.",
+      "price": 20000,
+      "duration_minutes": 15,
+      "category": "kiegeszito",
+      "note": "Nem igényel időpontot, leadáskor intézzük"
+    },
+    {
+      "id": "wheel-balancing",
+      "name": "Kerék kiegyensúlyozás (4 db)",
+      "description": "Dinamikus kerék kiegyensúlyozás 4 keréken.",
+      "price": 8000,
+      "duration_minutes": 30,
+      "category": "alap"
+    },
+    {
+      "id": "summer-check",
+      "name": "Nyári átvizsgálás + klíma töltés",
+      "description": "Teljes körű nyári átvizsgálás (fék, világítás, folyadékok) + klímarendszer ellenőrzés és töltés.",
+      "price": 25000,
+      "duration_minutes": 120,
+      "category": "komplex"
+    },
+    {
+      "id": "full-service",
+      "name": "Teljes körű szerviz csomag",
+      "description": "Gumicsere + kerékösszetartás + kiegyensúlyozás egy csomagban.",
+      "price": 30000,
+      "duration_minutes": 120,
+      "category": "komplex"
+    }
+  ],
+  "questions": [
+    {"key": "car_brand", "question": "Milyen autómárkád van?", "required": true},
+    {"key": "car_type", "question": "Milyen típus?", "required": true},
+    {"key": "license_plate", "question": "Mi a rendszám?", "required": false},
+    {"key": "notes", "question": "Van-e egyéb megjegyzés?", "required": false}
+  ],
+  "notifications": {
+    "confirmation_email": true,
+    "reminder_email": true,
+    "reminder_hours_before": 24,
+    "telegram_owner_notification": true
+  },
+  "google_calendar": {
+    "calendar_id": "primary"
+  }
+}
